@@ -11,6 +11,14 @@ Developed independently by **Eva Abou Harb**.
 
 MailGuard AI combines Artificial Intelligence, Natural Language Processing (NLP), Explainable AI (XAI), and cybersecurity techniques to help users identify potentially suspicious emails and make more informed security decisions.
 
+## 🚀 Live Demo
+
+Try MailGuard AI directly in your browser:
+
+[Launch MailGuard AI](https://mailguard-ai-eva.streamlit.app)
+
+No installation required.
+
 ## Key Features
 
 - AI-powered email spam classification
