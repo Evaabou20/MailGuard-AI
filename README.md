@@ -191,6 +191,32 @@ Preprocessing reduces certain privacy risks but does not guarantee complete anon
 - Improved privacy protection
 - Cloud deployment
 
+## Application Screenshots
+
+### Main Dashboard
+![MailGuard AI Dashboard](screenshots/dashboard.png)
+
+### Email Threat Detection
+![Threat Detection](screenshots/threat_detection1.png)
+
+### Security Indicators
+![Security Indicators](screenshots/threat_detection2.png)
+
+### Explainable AI
+![Explainable AI](screenshots/explainable_ai.png)
+
+### MailGuard AI Assistant
+![AI Assistant](screenshots/ai_assistant.png)
+
+### Security Analytics Dashboard
+![Security Analytics](screenshots/security_analytics.png)
+
+### Model Confidence Across Scans
+![Model Confidence](screenshots/model_confidence.png)
+
+### Email Scan History
+![Scan History](screenshots/scan_history.png)
+
 ## Developer
 
 **Eva Abou Harb**
